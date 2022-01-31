@@ -16,3 +16,15 @@
 
 
 # 4.3. Morpholological chart
+   
+
+
+
+
+
+
+
+#4.4.Generated concepts 
+
+    design 1
+    
