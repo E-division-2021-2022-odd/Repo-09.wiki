@@ -18,6 +18,10 @@
 
 ![image](https://user-images.githubusercontent.com/97436161/160374690-94e57af6-0e4c-4528-8fc6-ea4d3064a9e6.png)
 
+
 # 4. 3D model 
 
 ![image](https://user-images.githubusercontent.com/97436161/160376900-e6a00bc5-89b9-489c-b977-d711ef9dcf23.png)
+
+
+# 5. battery amd motor sizing of the system 
