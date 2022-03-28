@@ -15,3 +15,5 @@
 
 
 # 3. bills of material 
+
+![image](https://user-images.githubusercontent.com/97436161/160374690-94e57af6-0e4c-4528-8fc6-ea4d3064a9e6.png)
