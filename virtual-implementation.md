@@ -25,3 +25,5 @@
 
 
 # 5. battery amd motor sizing of the system 
+
+![image](https://user-images.githubusercontent.com/97436161/161100028-c149057a-a3b6-4957-b644-419b05b8eeee.png)
